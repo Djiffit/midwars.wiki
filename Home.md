@@ -16,3 +16,7 @@ Tässä olisi vähän kertausta:
 
 Yleistä: 
 Turhan monimutkaista logiikkaa tuli yritettyä tehdä heti.
+
+* Maanantai 23.5:
+  - Tutustuttu teamBot -logiikkaan
+  - Muokattu Heroja sopivammksi tiimipeleihin
