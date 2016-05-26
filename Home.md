@@ -7,7 +7,7 @@ Tässä olisi vähän kertausta:
   - Herojen skillejä saatu jotenkuten toimimaan. Osassa isoja ongelmia: Nymphora teleport, mistä saa haettua kaikki omat creepit...
 
 * Keskiviikko 18.5:
-  - Tekikö kukaan mitään? Joinakin muina päivinä tehty yli 5h
+  - Utility/execute toiminnallisuuden hyvin käsittäminen!
 
 * Torstai 19.5:
   - Lisää skillien hienosäätöä
@@ -24,3 +24,15 @@ Turhan monimutkaista logiikkaa tuli yritettyä tehdä heti.
 * Tiistai 24.5:
   - Sama kun maanantai, vähän säädetty tiimin harassia
   - Laitoksen koneiden kanssa säätö ja pelin bugit vei ison osan päivästä
+
+* Keskiviikko 25.5:
+  - Kuriirin käytön ja tavaroiden ostologiikan hienosäätämistä
+
+* Torstai 26.5:
+  - Sankareiden pikkuviilauksia, vielä kuitenkin suuria vikoja: esim. joskus jäävät juoksemaan ympyrää tukikohdassa
+
+Loppukatsaus: 
+
+Kaiken kaikkiaan kurssi oli hyvin mukava, mutta ensimmäisellä viikolla alkuun lähteminen oli etenkin hyvin vaikeaa, sillä toiminnallisuuksien toteuttamiseen tarvittavien komentojen ja esimerkkien löytäminen oli hyvin vaikeaa. Ja lopulta vaikka on saanut jonkinlaisen käsityksen on melko vaikeata keksiä minkälaisia toiminnallisuuksia kannattaisi luoda. Iso ongelma myös oli tämänlaisten teköälyjen mukana tuoma eri luotujen skenaarion testaamisen vaikeus ja toimivuuden evaluointi, etenkin kun ei ole paljoa kokemusta itse pelistä. 
+
+Ensimmäisellä viikolla etenkin tekeminen sujui melko hyvin, sillä kaikki olivat aika lailla samaan aikaan samassa paikassa  työskentelemässä. Toisella viikolla ongelmana oli aika paljon aikataulujen ristiriidat, ja pääsi ihmettelemään itsekseen mitä muut ovat saaneet aikaan, mikä aiheutti aika paljon ongelmia sillä toisin kuin ensimmäisellä viikolla aika paljon eri ominaisuudet toimivat yhdessä. 
