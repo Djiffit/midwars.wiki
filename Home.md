@@ -39,3 +39,5 @@ Ensimmäisellä viikolla etenkin tekeminen sujui melko hyvin, sillä kaikki oliv
 
 Ensimmäisellä viikolla päästiin mielestämme tavoitteisiin ihan hyvin ja sankarit menestyivät muiden sankareita vastaan. Toisesta viikosta jäi sellainen tunne, ettei omanlaista tiimikäyttäytymistä saatu aikaiseksi juuri ollenkaan. Suurin osa ajasta meni yleisen epätoivotun käyttäytymisen korjailuun, ja sitäkin jäi vielä jonkun verran.
 Yksittäisiä sankareita saatiin tosin hieman tiimipeleihin sopivammiksi.
+
+- Simo Korkolainen, Konsta Kutvonen, Olli-Pekka Lindström
